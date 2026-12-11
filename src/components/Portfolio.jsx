@@ -48,7 +48,7 @@ const Portfolio = () => {
         {projects.map((project) => (
           <article
             key={project.id}
-            className="group flex flex-col justify-between rounded-3xl border border-neutral-200/80 bg-white p-6 transition hover:border-neutral-300 hover:shadow-md"
+            className="group flex flex-col justify-between rounded-3xl border border-neutral-200/80 bg-white p-6 transition hover:border-neutral-300 hover:shadow-md" 
           >
             <div>
               <div className="flex items-start justify-between gap-4">

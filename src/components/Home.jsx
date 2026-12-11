@@ -3,12 +3,17 @@ import { Link } from "react-router-dom";
 import { ArrowRight } from "lucide-react";
 
 const Home = () => {
-  const [count, setCount] = useState(0);
-  function increase() {
-    setCount(count + 1)
-  }
-  function decrease() {
-    setCount(count - 1)
+  const [cart, setCart] = useState({
+    drink: 'Pakola',
+    water: 'Aqua',
+    total: 250,
+  });
+
+  function updateCart() {
+    setCart(prev => ({
+      ...prev,
+      total: 270,
+    }));
   }
 
   return (
@@ -41,7 +46,6 @@ const Home = () => {
             Get in Touch
           </Link>
         </div>
-        
       </section>
 
       {/* Highlights */}
@@ -65,6 +69,8 @@ const Home = () => {
           </p>
         </div>
       </section>
+      {/* Counter */}
+     
     </main>
   );
 };

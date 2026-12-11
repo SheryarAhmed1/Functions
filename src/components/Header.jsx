@@ -33,10 +33,10 @@ const Header = () => {
                         </li>
                         <li>
                             <Link
-                                to="/contact"
+                                to="/Projects"
                                 className="rounded-full bg-neutral-900 px-4 py-1.5 text-white transition hover:bg-neutral-800"
                             >
-                                Contact
+                                Projects
                             </Link>
                         </li>
                         <LoginBtn />

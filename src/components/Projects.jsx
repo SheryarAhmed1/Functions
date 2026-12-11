@@ -1,4 +1,3 @@
-
 import React, { useState } from "react";
 import { Pencil, Plus, Trash2, X } from "lucide-react";
 
@@ -11,7 +10,8 @@ const Projects = () => {
     const [skills, setSkills] = useState([
         "HTML",
         "CSS",
-        "Javascript"
+        "Javascript",
+        "Git"
     ]);
 
     // Input States
@@ -24,7 +24,7 @@ const Projects = () => {
         "Node.js",
         "PHP",
         "Laravel",
-        "MySQL"
+   
     ];
 
     // Counter Functions
